@@ -1,5 +1,5 @@
 const portfolioData = {
-  "name": "STILL FRAME",
+  "name": "Your Portfolio",
   "author": "Your Name Here",
   "language": "both",
   "bioCn": "用照片记录光线穿过日常的时刻。",

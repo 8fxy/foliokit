@@ -1,7 +1,7 @@
 const site = {
   "demo": true,
   "language": "both",
-  "name": "STILL FRAME",
+  "name": "Your Portfolio",
   "author": "Your Name Here",
   "bioCn": "用照片记录光线穿过日常的时刻。",
   "bioEn": "I photograph the way light moves through everyday places.",
