@@ -1,0 +1,12 @@
+node_modules/
+.cache/
+dist/
+.DS_Store
+.env*
+photos/*
+!photos/between-days/
+!photos/urban-echoes/
+photos/*/*
+photos-optimized/
+fonts/Noto*.woff2
+*.log

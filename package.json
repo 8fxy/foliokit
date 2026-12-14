@@ -1,0 +1,16 @@
+{
+  "name": "photography-portfolio-template",
+  "private": true,
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "sync": "node scripts/sync-photos.js",
+    "check": "node scripts/check-site.js",
+    "export": "node scripts/export-site.js"
+  },
+  "dependencies": {
+    "sharp": "^0.34.3",
+    "csv-parse": "^6.1.0",
+    "csv-stringify": "^6.6.0",
+    "subset-font": "^2.4.0"
+  }
+}

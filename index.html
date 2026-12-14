@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STILL FRAME</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- fonts:start -->
+    <link rel="preload" href="fonts/EBGaramond.a47b126c5c8d.woff2" as="font" type="font/woff2" crossorigin>
+    <style>
+        @font-face { font-family: 'EB Garamond'; font-style: normal; font-weight: 400 800; font-display: swap; src: url('fonts/EBGaramond.a47b126c5c8d.woff2') format('woff2'); }
+        @font-face { font-family: 'EB Garamond'; font-style: italic; font-weight: 400; font-display: swap; src: url('fonts/EBGaramond-Italic.fdea26933f63.woff2') format('woff2'); }
+        @font-face { font-family: 'Noto Serif SC'; font-weight: 400 700; font-display: swap; src: url('fonts/NotoSerifSC.60af070503beae6d.woff2') format('woff2'); }
+    </style>
+    <!-- fonts:end -->
+</head>
+<body>
+
+    <nav>
+        <button class="logo" type="button" aria-label="Show home section"><strong></strong></button>
+        <div class="nav-links">
+            <button class="nav-item active" type="button" data-section="home" aria-current="page"><strong>Home</strong></button>
+            <button class="nav-item" type="button" data-section="projects" aria-current="false"><strong>Projects</strong></button>
+            <button class="nav-item" type="button" data-section="about" aria-current="false"><strong>About</strong></button>
+        </div>
+    </nav>
+
+    <section id="home" class="content-section active">
+       <div class="gallery" id="home-gallery"></div>
+    </section>
+
+    <section id="projects" class="content-section">
+  <div class="project-wrapper">
+    <div class="project-sidebar" id="project-sidebar"></div>
+    <div class="project-content" id="project-content"></div>
+  </div>
+    </section>
+
+    <section id="about" class="content-section">
+        <div class="about-container">
+            <div id="avatar-wrapper" class="avatar-wrapper"></div>
+        </div>
+    </section>
+
+    <footer></footer>
+
+<!-- 图片灯箱 -->
+<dialog class="lightbox" id="lightbox" aria-label="Image preview">
+  <button class="lightbox-close" type="button" aria-label="Close image preview">×</button>
+  <div class="lightbox-stage">
+    <img class="lightbox-img" id="lightbox-img" alt="">
+    <div class="lightbox-caption" id="lightbox-caption" aria-live="polite"></div>
+  </div>
+ </dialog>
+<script src="photo-manifest.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
