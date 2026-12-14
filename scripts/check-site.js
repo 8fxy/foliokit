@@ -12,7 +12,7 @@ async function check(release) {
     if (data.avatar) files.push(data.avatar.file.split('?')[0]);
     if (release) {
         validate(data.demo===false,'Set demo to false only after replacing all samples.');
-        validate(!/still frame|alex chen|hello@example\.com|between[- ]days|urban[- ]echoes|日常之间|城市余光|用照片记录光线穿过日常|I photograph the way light|静静等待午后|Afternoon light settles|从一段楼梯|Geometry at dusk/i.test(JSON.stringify(data)), 'Replace demo identity, bio, projects and contacts.');
+        validate(!/still frame|Your Name Here|hello@example\.com|between[- ]days|urban[- ]echoes|日常之间|城市余光|用照片记录光线穿过日常|I photograph the way light|静静等待午后|Afternoon light settles|从一段楼梯|Geometry at dusk/i.test(JSON.stringify(data)), 'Replace demo identity, bio, projects and contacts.');
         if (data.avatar) validate(!demoHashes.has(data.avatar.file.split('=')[1]),'Replace demo avatar');
     }
     for (const photo of Object.values(manifest).flat()) {

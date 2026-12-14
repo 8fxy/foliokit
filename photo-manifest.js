@@ -1,6 +1,6 @@
 const portfolioData = {
   "name": "STILL FRAME",
-  "author": "Alex Chen",
+  "author": "Your Name Here",
   "language": "both",
   "bioCn": "用照片记录光线穿过日常的时刻。",
   "bioEn": "I photograph the way light moves through everyday places.",
