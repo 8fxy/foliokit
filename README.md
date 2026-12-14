@@ -1,4 +1,4 @@
-# Photography Portfolio Template
+# FolioKit — Your portfolio, built with AI.
 
 一个可以交给 AI 帮你搭建的静态摄影网站。中文、英文、双语可选，桌面双列项目、手机单列、高清灯箱和本地字体。无需数据库或在线图片服务。
 
